@@ -29,7 +29,7 @@ def buat_biling():
                 pc = input('''
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃  Mau main di PC mana?      ┃
-┃    (contoh PC-1)           ┃
+┃    (contoh 1)              ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛ 
 > ''')
 
